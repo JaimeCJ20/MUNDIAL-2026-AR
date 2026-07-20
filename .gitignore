@@ -1,0 +1,45 @@
+# Unity generado
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]ser[Ss]ettings/
+
+# Paquetes pesados que no deben versionarse
+Packages/*.tgz
+Packages/com.unity.ai.assistant/
+
+# Referencias temporales del AI Toolkit
+Assets/AI Toolkit/Temp/
+
+# Archivos de configuración de IDEs
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Autogenerado
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Archivos de crash reports
+sysinfo.txt
+
+# Builds nativos
+*.apk
+*.aab
+*.unitypackage
+*.app

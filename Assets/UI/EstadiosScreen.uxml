@@ -1,0 +1,74 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/EstadiosScreen.uss" />
+    <ui:VisualElement name="root" class="full-screen bg-dark">
+
+        <ui:VisualElement class="status-bar">
+            <ui:Label text="MÓDULO - ESTADIOS" class="status-left" />
+            <ui:Label text="14:32" class="status-right" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="navigation-header">
+            <ui:Button name="btn-back-menu" text="← MENÚ" class="btn-back" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="config-title-row">
+            <ui:Label text="ESTADIOS AR" class="config-title" />
+            <ui:Label text="3 SEDES" class="card-tag card-tag-orange" />
+        </ui:VisualElement>
+
+        <ui:ScrollView class="scroll-view-container">
+
+            <ui:Label text="LISTA DE SEDES" class="section-label" />
+
+            <!-- AZTECA -->
+            <ui:VisualElement class="stadium-card">
+                <ui:Button name="btn-toggle-azteca" class="stadium-header">
+                    <ui:Label text="01" class="stadium-number" />
+                    <ui:VisualElement class="stadium-info">
+                        <ui:Label text="ESTADIO AZTECA" class="stadium-name" />
+                        <ui:Label text="Ciudad de México · Cap. 72,766" class="stadium-desc" />
+                    </ui:VisualElement>
+                    <ui:Label text="GRUPOS" class="badge-phase badge-grupos" />
+                </ui:Button>
+                <ui:VisualElement name="preview-azteca" class="model-preview-container">
+                    <ui:Image name="image-azteca" class="model-preview-image" />
+                    <ui:Label text="Arrastra para rotar" class="model-preview-hint" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- METLIFE -->
+            <ui:VisualElement class="stadium-card">
+                <ui:Button name="btn-toggle-metlife" class="stadium-header">
+                    <ui:Label text="02" class="stadium-number" />
+                    <ui:VisualElement class="stadium-info">
+                        <ui:Label text="METLIFE STADIUM" class="stadium-name" />
+                        <ui:Label text="Nueva York/Nueva Jersey · Cap. 82,500" class="stadium-desc" />
+                    </ui:VisualElement>
+                    <ui:Label text="FINAL" class="badge-phase badge-final" />
+                </ui:Button>
+                <ui:VisualElement name="preview-metlife" class="model-preview-container">
+                    <ui:Image name="image-metlife" class="model-preview-image" />
+                    <ui:Label text="Arrastra para rotar" class="model-preview-hint" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- VANCOUVER -->
+            <ui:VisualElement class="stadium-card">
+                <ui:Button name="btn-toggle-vancouver" class="stadium-header">
+                    <ui:Label text="03" class="stadium-number" />
+                    <ui:VisualElement class="stadium-info">
+                        <ui:Label text="BC PLACE" class="stadium-name" />
+                        <ui:Label text="Vancouver · Cap. 54,500" class="stadium-desc" />
+                    </ui:VisualElement>
+                    <ui:Label text="GRUPOS" class="badge-phase badge-grupos" />
+                </ui:Button>
+                <ui:VisualElement name="preview-vancouver" class="model-preview-container">
+                    <ui:Image name="image-vancouver" class="model-preview-image" />
+                    <ui:Label text="Arrastra para rotar" class="model-preview-hint" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+        </ui:ScrollView>
+
+    </ui:VisualElement>
+</ui:UXML>

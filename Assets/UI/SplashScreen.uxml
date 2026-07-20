@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/SplashScreen.uss?fileID=7433441132597879392&amp;guid=f88f7d5df2caff343bde70f7f5d2e130&amp;type=3#SplashScreen"/>
+    <ui:VisualElement name="root" class="bg-gradient full-screen">
+        <ui:VisualElement name="header" class="header-container">
+            <ui:Label text="FIFA OFFICIAL" class="header-text text-cyan"/>
+            <ui:Label text="AR PLATFORM" class="header-text text-cyan text-right"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="main-content" class="center-container">
+            <ui:VisualElement name="trophy-container" class="trophy-glow">
+                <ui:VisualElement name="trophy-shape" class="trophy-shape"/>
+            </ui:VisualElement>
+            <ui:Label text="FIFA WORLD CUP" class="subtitle text-spaced text-white"/>
+            <ui:Label text="2026" class="title-giant text-glow-cyan"/>
+            <ui:Label text="USA • CANADA • MEXICO" class="subtitle-countries text-spaced text-cyan"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="terminal-container" class="terminal-box" style="height: 621px; width: 994px; justify-content: space-evenly; align-items: flex-start; align-self: flex-start; flex-direction: column; position: relative; top: auto; bottom: auto; left: auto; right: 25px;">
+            <ui:ScrollView name="log-scroll" class="log-container" style="width: 863px;">
+                <ui:Label text="SISTEMA AR - INICIALIZANDO..." class="log-line" style="height: 30px; width: 827px;"/>
+            </ui:ScrollView>
+            <ui:VisualElement name="progress-bar-container" class="progress-container" style="height: 11px; width: 906px;">
+                <ui:VisualElement name="progress-bar-fill" class="progress-fill"/>
+            </ui:VisualElement>
+            <ui:Label name="progress-text" text="CARGANDO 0%" class="progress-label text-cyan" style="height: 45px; width: 860px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="footer" class="footer-container">
+            <ui:Button name="start-btn" text="INICIAR EXPERIENCIA AR" class="btn-start"/>
+            <ui:Label text="SISTEMA LISTO - TOCA PARA CONTINUAR" class="btn-subtext"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

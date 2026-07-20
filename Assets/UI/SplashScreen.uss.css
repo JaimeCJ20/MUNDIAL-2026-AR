@@ -1,0 +1,163 @@
+/*
+2026-07-14 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+using System;
+using UnityEditor;
+using UnityEngine;
+class SplashScreen.uss
+{
+    .full-screen {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        justify-content: space-between;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+    
+    .bg-gradient {
+        background-color: #030814;
+        background-image: radial-gradient(circle, #0a1b3a 0%, #020612 100%);
+    }
+    
+    .text-cyan {
+        color: #00f0ff;
+    }
+    
+    .text-white {
+        color: #ffffff;
+    }
+    
+    .text-spaced {
+        letter-spacing: 5px;
+    }
+    
+    /* Encabezado */
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        border-bottom-width: 1px;
+        border-bottom-color: rgba(0, 240, 255, 0.2);
+        padding-bottom: 15px;
+    }
+    
+    .header-text {
+        font-size: 11px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+    
+    /* Contenido Principal */
+    .center-container {
+        align-items: center;
+        justify-content: center;
+        flex-grow: 1;
+    }
+    
+    .trophy-glow {
+        border-radius: 50px;
+        background-color: rgba(0, 240, 255, 0.05);
+        border-width: 2px;
+        border-color: rgba(0, 240, 255, 0.3);
+        padding: 25px;
+        margin-bottom: 25px;
+    }
+    
+    /* Representación básica del trofeo en USS */
+    .trophy-shape {
+        width: 50px;
+        height: 50px;
+        background-color: #00f0ff;
+        border-bottom-left-radius: 25px;
+        border-bottom-right-radius: 25px;
+    }
+    
+    .subtitle {
+        font-size: 14px;
+        font-weight: bold;
+    }
+    
+    .title-giant {
+        font-size: 75px;
+        -unity-font-style: bold;
+        color: #ffffff;
+        letter-spacing: -2px;
+    }
+    
+    /* Consola de carga / Terminal */
+    .terminal-box {
+        background-color: rgba(2, 6, 18, 0.9);
+        border-width: 1px;
+        border-color: #00f0ff;
+        border-radius: 8px;
+        padding: 15px;
+        height: 130px;
+        width: 100%;
+        max-width: 500px;
+        align-self: center;
+        margin-bottom: 30px;
+    }
+    
+    .log-container {
+        flex-grow: 1;
+        margin-bottom: 10px;
+    }
+    
+    .log-line {
+        font-size: 11px;
+        color: rgba(0, 240, 255, 0.7);
+        margin-bottom: 4px;
+    }
+    
+    .progress-container {
+        height: 6px;
+        background-color: rgba(0, 240, 255, 0.1);
+        border-radius: 3px;
+        overflow: hidden;
+    }
+    
+    .progress-fill {
+        height: 100%;
+        width: 0%;
+        background-color: #00f0ff;
+    }
+    
+    .progress-label {
+        font-size: 10px;
+        align-self: flex-end;
+        margin-top: 4px;
+    }
+    
+    /* Botón inferior */
+    .footer-container {
+        align-items: center;
+    }
+    
+    .btn-start {
+        background-color: #00f0ff;
+        color: #030814;
+        border-width: 0;
+        border-radius: 6px;
+        padding: 15px 40px;
+        font-size: 15px;
+        font-weight: bold;
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .btn-start:hover {
+        background-color: #80f8ff;
+    }
+    
+    .btn-start:active {
+        background-color: #00b0c0;
+    }
+    
+    .btn-subtext {
+        font-size: 10px;
+        color: rgba(255, 255, 255, 0.4);
+        margin-top: 8px;
+    }
+}

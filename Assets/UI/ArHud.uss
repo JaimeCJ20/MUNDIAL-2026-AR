@@ -1,0 +1,156 @@
+/*
+2026-07-18 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+/*
+2026-07-15 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+:root {
+    --color-primary: #00f3ff;
+    --color-secondary: #00ff88;
+    --color-text-white: #ffffff;
+    --color-text-muted: #8892b0;
+    --color-bg-panel: rgba(11, 19, 35, 0.7);
+    --color-border: rgba(0, 243, 255, 0.3);
+}
+
+.full-screen-transparent {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: transparent;
+}
+
+/* Header Info Overlay */
+.hud-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+}
+
+.btn-hud-back {
+    background-color: var(--color-bg-panel);
+    border-color: var(--color-primary);
+    border-width: 2px;
+    border-radius: 8px;
+    color: var(--color-text-white);
+    font-size: 22px;
+    -unity-font-style: bold;
+    padding: 16px 32px;
+}
+
+/* Pulse AR Active Indicator */
+.indicator-container {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(6, 12, 23, 0.8);
+    padding: 12px 24px;
+    border-radius: 8px;
+    border-width: 2px;
+    border-color: rgba(0, 255, 136, 0.3);
+}
+
+.indicator-pulse {
+    width: 16px;
+    height: 16px;
+    background-color: var(--color-secondary);
+    border-radius: 8px;
+    margin-right: 12px;
+}
+
+.indicator-text {
+    font-size: 20px;
+    color: var(--color-secondary);
+    -unity-font-style: bold;
+}
+
+/* Reticle / Scanner Viewfinder in the Center */
+.reticle-container {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.scanner-frame {
+    width: 450px;
+    height: 450px;
+    border-color: rgba(0, 243, 255, 0.15);
+    border-width: 2px;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sci-fi Corners for Scanner */
+.scanner-corner {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-color: var(--color-primary);
+}
+
+.sc-tl {
+    top: -4px;
+    left: -2px;
+    border-top-width: 6px;
+    border-left-width: 6px;
+}
+
+.sc-tr {
+    top: -4px;
+    right: -2px;
+    border-top-width: 6px;
+    border-right-width: 6px;
+}
+
+.sc-bl {
+    bottom: -4px;
+    left: -2px;
+    border-bottom-width: 6px;
+    border-left-width: 6px;
+}
+
+.sc-br {
+    bottom: -4px;
+    right: -2px;
+    border-bottom-width: 6px;
+    border-right-width: 6px;
+}
+
+.scanner-laser {
+    width: 90%;
+    height: 4px;
+    background-color: var(--color-primary);
+    opacity: 0.7;
+}
+
+/* Bottom HUD Guide Text */
+.hud-footer {
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.guide-box {
+    background-color: rgba(6, 12, 23, 0.85);
+    border-color: var(--color-border);
+    border-width: 2px;
+    border-radius: 12px;
+    padding: 20px 40px;
+    max-width: 85%;
+}
+
+.guide-text {
+    font-size: 24px;
+    color: var(--color-primary);
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+}
+
+.guide-subtext {
+    font-size: 18px;
+    color: var(--color-text-muted);
+    -unity-text-align: middle-center;
+    margin-top: 8px;
+}

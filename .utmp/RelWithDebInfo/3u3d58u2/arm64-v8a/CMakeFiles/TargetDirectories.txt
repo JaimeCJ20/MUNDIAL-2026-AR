@@ -1,0 +1,5 @@
+E:/PROYECTOS UNITY/proyecto personal/.utmp/RelWithDebInfo/3u3d58u2/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/PROYECTOS UNITY/proyecto personal/.utmp/RelWithDebInfo/3u3d58u2/arm64-v8a/CMakeFiles/rebuild_cache.dir
+E:/PROYECTOS UNITY/proyecto personal/.utmp/RelWithDebInfo/3u3d58u2/arm64-v8a/GameActivity/CMakeFiles/game.dir
+E:/PROYECTOS UNITY/proyecto personal/.utmp/RelWithDebInfo/3u3d58u2/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+E:/PROYECTOS UNITY/proyecto personal/.utmp/RelWithDebInfo/3u3d58u2/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

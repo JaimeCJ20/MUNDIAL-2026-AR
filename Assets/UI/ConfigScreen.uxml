@@ -1,0 +1,114 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/ConfigScreen.uss" />
+    <ui:VisualElement name="root" class="full-screen bg-dark">
+
+        <ui:VisualElement class="status-bar">
+            <ui:Label text="MÓDULO - CONFIG" class="status-left" />
+            <ui:Label text="14:32" class="status-right" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="navigation-header">
+            <ui:Button name="btn-back-menu" text="← MENÚ" class="btn-back" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="config-title-row">
+            <ui:Label text="CONFIGURACIÓN AR" class="config-title" />
+            <ui:Label text="CONFIG" class="card-tag card-tag-purple" />
+        </ui:VisualElement>
+
+        <ui:ScrollView class="scroll-view-container">
+
+            <ui:Label text="CÁMARA Y SENSOR" class="section-label" />
+
+            <ui:VisualElement class="setting-card">
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement>
+                        <ui:Label text="MODO DE CÁMARA" class="setting-title" />
+                        <ui:Label text="Detección automática o manual" class="setting-desc" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="segmented-control">
+                        <ui:Button name="btn-mode-auto" text="AUTO" class="segmented-btn segmented-btn-active" />
+                        <ui:Button name="btn-mode-manual" text="MANUAL" class="segmented-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="setting-card">
+                <ui:VisualElement class="setting-row">
+                    <ui:Label text="BRILLO AR" class="setting-title" />
+                    <ui:Label name="label-brightness-value" text="72%" class="value-badge" />
+                </ui:VisualElement>
+                <ui:Label text="Intensidad del overlay en cámara" class="setting-desc" />
+                <ui:Slider name="slider-brightness" low-value="0" high-value="100" value="72" class="ar-slider" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="setting-card setting-card-row">
+                <ui:VisualElement>
+                    <ui:Label text="OVERLAY DE STATS" class="setting-title" />
+                    <ui:Label text="Mostrar datos sobre la imagen" class="setting-desc" />
+                </ui:VisualElement>
+                <ui:Toggle name="toggle-stats" class="ar-switch" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="setting-card setting-card-row">
+                <ui:VisualElement>
+                    <ui:Label text="HEAT MAP EN VIVO" class="setting-title" />
+                    <ui:Label text="Visualizar zonas de calor en campo" class="setting-desc" />
+                </ui:VisualElement>
+                <ui:Toggle name="toggle-heatmap" class="ar-switch" />
+            </ui:VisualElement>
+
+            <ui:Label text="PREFERENCIAS GENERALES" class="section-label" />
+
+            <ui:VisualElement class="setting-card">
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement>
+                        <ui:Label text="UNIDADES" class="setting-title" />
+                        <ui:Label text="Sistema de medición para distancias" class="setting-desc" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="segmented-control">
+                        <ui:Button name="btn-unit-metric" text="MÉTRICO" class="segmented-btn segmented-btn-active" />
+                        <ui:Button name="btn-unit-imperial" text="IMPERIAL" class="segmented-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="setting-card">
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement>
+                        <ui:Label text="IDIOMA" class="setting-title" />
+                        <ui:Label text="Idioma de la interfaz AR" class="setting-desc" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="segmented-control">
+                        <ui:Button name="btn-lang-es" text="ES" class="segmented-btn segmented-btn-active" />
+                        <ui:Button name="btn-lang-en" text="EN" class="segmented-btn" />
+                        <ui:Button name="btn-lang-pt" text="PT" class="segmented-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:Label text="CALIBRACIÓN DE DISPOSITIVO" class="section-label" />
+
+            <ui:VisualElement class="gyro-box">
+                <ui:Label text="ESTADO DEL GIROSCOPIO" class="gyro-title" />
+                <ui:VisualElement class="gyro-values-row">
+                    <ui:VisualElement class="gyro-value-col">
+                        <ui:Label text="X" class="gyro-axis-label" />
+                        <ui:Label name="label-gyro-x" text="0.00°" class="gyro-value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="gyro-value-col">
+                        <ui:Label text="Y" class="gyro-axis-label" />
+                        <ui:Label name="label-gyro-y" text="0.00°" class="gyro-value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="gyro-value-col">
+                        <ui:Label text="Z" class="gyro-axis-label" />
+                        <ui:Label name="label-gyro-z" text="0.00°" class="gyro-value" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button name="btn-recalibrate" text="RECALIBRAR SENSOR" class="btn-recalibrate" />
+            </ui:VisualElement>
+
+        </ui:ScrollView>
+
+    </ui:VisualElement>
+</ui:UXML>

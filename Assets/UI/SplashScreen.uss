@@ -1,0 +1,146 @@
+/*
+2026-07-18 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+/*
+2026-07-14 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+:root {
+    --color-bg: 
+#060c17;
+    --color-primary: 
+#00f3ff;
+    --color-secondary: 
+#00ff88;
+    --color-text-white: 
+#ffffff;
+    --color-text-muted: 
+#8892b0;
+    --font-size-title: 96px;
+    --font-size-subtitle: 32px;
+    --font-size-body: 24px;
+}
+.full-screen {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+.bg-gradient {
+    background-color: var(--color-bg);
+}
+.header-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px 40px;
+}
+.header-text {
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+.text-cyan {
+    color: var(--color-primary);
+}
+.text-right {
+    -unity-text-align: upper-right;
+}
+.center-container {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+.trophy-glow {
+    width: 220px;
+    height: 220px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    background-color: rgba(0, 243, 255, 0.05);
+    border-radius: 110px;
+    border-width: 2px;
+    border-color: rgba(0, 243, 255, 0.2);
+}
+.trophy-shape {
+    width: 90px;
+    height: 130px;
+    background-color: 
+#ffd700;
+    border-radius: 15px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+.subtitle {
+    font-size: var(--font-size-subtitle);
+    -unity-font-style: bold;
+}
+.text-white {
+    color: var(--color-text-white);
+}
+.title-giant {
+    font-size: var(--font-size-title);
+    -unity-font-style: bold;
+    color: var(--color-text-white);
+    margin: 20px 0;
+}
+.text-glow-cyan {
+    color: var(--color-primary);
+}
+.subtitle-countries {
+    font-size: 28px;
+    -unity-font-style: bold;
+}
+.terminal-box {
+    background-color: rgba(11, 19, 35, 0.9);
+    border-color: var(--color-primary);
+    border-width: 2px;
+    border-radius: 12px;
+    margin: 30px 20px;
+    padding: 25px 35px; /* más padding lateral para que el texto no se vea pegado al borde */
+    height: 300px;
+    justify-content: space-between;
+}
+.log-container {
+    flex-grow: 1;
+    margin-bottom: 25px;
+}
+.log-line {
+    font-size: var(--font-size-body); /* 24px, se mantiene bien con el nuevo ancho */
+    color: var(--color-secondary);
+    margin-bottom: 8px;
+}
+.progress-container {
+    height: 20px; /* un poco más gruesa, antes 16px, para que no se vea delgada en un recuadro ancho */
+    background-color: rgba(0, 243, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+.progress-fill {
+    height: 100%;
+    background-color: var(--color-primary);
+    width: 0%;
+}
+.progress-label {
+    font-size: 20px; /* antes 24px (var(--font-size-body)), un poco más chico para que no se vea forzado */
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+}
+.footer-container {
+    align-items: center;
+    padding-bottom: 60px;
+}
+.btn-start {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    font-size: 32px;
+    -unity-font-style: bold;
+    padding: 20px 60px;
+    border-radius: 40px;
+    border-width: 0;
+}
+.btn-subtext {
+    font-size: 18px;
+    color: var(--color-text-muted);
+    margin-top: 12px;
+}
+

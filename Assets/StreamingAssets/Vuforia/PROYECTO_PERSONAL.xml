@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="escudobrasil" size="100.000000 100.000000" />
+    <ImageTarget name="castellano" size="100.000000 97.714737" />
+    <ImageTarget name="croacia" size="100.000000 100.000000" />
+    <ImageTarget name="portugal" size="100.000000 142.618378" />
+    <ImageTarget name="federacion_inglesa" size="100.000000 100.000000" />
+  </Tracking>
+</QCARConfig>

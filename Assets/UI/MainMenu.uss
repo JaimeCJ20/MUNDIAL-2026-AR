@@ -1,0 +1,365 @@
+/*
+2026-07-18 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+/*
+2026-07-14 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+*/
+:root {
+    --color-bg: #060c17;
+    --color-bg-card: rgba(11, 19, 35, 0.9);
+    --color-primary: #00f3ff;
+    --color-secondary: #00ff88;
+    --color-purple: #a600ff;
+    --color-text-white: #ffffff;
+    --color-text-muted: #8892b0;
+    --color-border: rgba(0, 243, 255, 0.15);
+}
+
+.full-screen {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.bg-dark {
+    background-color: var(--color-bg);
+}
+
+/* Status Bar & Header */
+.status-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: rgba(6, 12, 23, 0.5);
+}
+
+.status-left {
+    font-size: 20px;
+    color: var(--color-primary);
+    -unity-font-style: bold;
+}
+
+.status-right {
+    font-size: 20px;
+    color: var(--color-text-muted);
+    -unity-text-align: middle-right;
+}
+
+.navigation-header {
+    padding: 25px 30px 10px 30px;
+}
+
+.btn-back {
+    background-color: transparent;
+    border-width: 0;
+    color: var(--color-text-muted);
+    font-size: 20px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    padding: 0;
+    margin: 0;
+}
+
+.btn-back:hover {
+    color: var(--color-primary);
+}
+
+/* Row of Badges */
+.badge-row {
+    flex-direction: row;
+    padding: 10px 30px;
+    margin-bottom: 25px;
+}
+
+.badge {
+    border-width: 2px;
+    border-color: rgba(0, 243, 255, 0.3);
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin-right: 15px;
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: var(--color-primary);
+}
+
+.badge-green {
+    border-color: rgba(0, 255, 136, 0.3);
+    color: var(--color-secondary);
+}
+
+/* Title Section */
+.hero-section {
+    padding: 0 30px;
+    margin-bottom: 35px;
+}
+
+.hero-title-main {
+    font-size: 72px;
+    -unity-font-style: bold;
+    color: var(--color-text-white);
+    margin: 0;
+    padding: 0;
+}
+
+.hero-title-sub {
+    font-size: 60px;
+    -unity-font-style: bold;
+    color: var(--color-primary);
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+.hero-desc {
+    font-size: 24px;
+    color: var(--color-text-muted);
+    white-space: normal;
+    overflow: visible;
+}
+
+/* Scroll Container for Cards */
+.scroll-view-container {
+    flex-grow: 1;
+    margin-bottom: 130px; /* Space for the bottom tab bar */
+}
+
+/* Grid/Layout of the Cards - STACKED VERTICALLY FOR PORTRAIT MOBILE */
+.cards-container {
+    flex-direction: column;
+    padding: 15px 30px;
+}
+
+.card {
+    width: 100%;
+    background-color: var(--color-bg-card);
+    border-width: 2px;
+    border-color: var(--color-border);
+    padding: 25px;
+    border-radius: 8px;
+    position: relative;
+    height: 300px;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+/* Sci-Fi Corner Brackets on Cards */
+.corner-bracket {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+}
+
+.bracket-tl {
+    top: -2px;
+    left: -2px;
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-top-color: var(--color-primary);
+    border-left-color: var(--color-primary);
+}
+
+.bracket-tr {
+    top: -2px;
+    right: -2px;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-top-color: var(--color-primary);
+    border-right-color: var(--color-primary);
+}
+
+.bracket-bl {
+    bottom: -2px;
+    left: -2px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-bottom-color: var(--color-primary);
+    border-left-color: var(--color-primary);
+}
+
+.bracket-br {
+    bottom: -2px;
+    right: -2px;
+    border-bottom-width: 3px;
+    border-right-width: 3px;
+    border-bottom-color: var(--color-primary);
+    border-right-color: var(--color-primary);
+}
+
+/* Purple bracket overrides for config card */
+.bracket-purple {
+    border-top-color: var(--color-purple);
+    border-left-color: var(--color-purple);
+    border-right-color: var(--color-purple);
+    border-bottom-color: var(--color-purple);
+}
+
+/* Card Header (Icon and Badge) */
+.card-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-icon-container {
+    width: 70px;
+    height: 70px;
+    border-width: 2px;
+    border-color: var(--color-border);
+    align-items: center;
+    justify-content: center;
+}
+
+.card-icon-camera {
+    width: 35px;
+    height: 35px;
+    background-color: var(--color-primary);
+    border-radius: 4px;
+}
+
+.card-icon-settings {
+    width: 35px;
+    height: 35px;
+    background-color: var(--color-purple);
+    border-radius: 8px;
+}
+
+.card-tag {
+    font-size: 16px;
+    -unity-font-style: bold;
+    padding: 4px 10px;
+    background-color: rgba(6, 12, 23, 0.8);
+    border-width: 2px;
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.card-tag-purple {
+    border-color: var(--color-purple);
+    color: var(--color-purple);
+}
+
+/* Card Body */
+.card-body {
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+.card-title-purple {
+    color: #ce93d8;
+}
+
+.card-desc {
+    font-size: 20px;
+    color: var(--color-text-muted);
+    white-space: normal;
+    overflow: visible;
+}
+
+/* Card Footer */
+.card-footer {
+    margin-top: 15px;
+}
+
+.card-action-btn {
+    background-color: transparent;
+    border-width: 0;
+    color: var(--color-primary);
+    font-size: 20px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    padding: 0;
+    margin: 0;
+}
+
+.card-action-btn-purple {
+    color: #ce93d8;
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 110px;
+    background-color: #0b1323;
+    border-top-width: 2px;
+    border-top-color: rgba(0, 243, 255, 0.1);
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-tab {
+    align-items: center;
+    justify-content: center;
+    width: 23%;
+    height: 100%;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.nav-tab-icon {
+    width: 35px;
+    height: 35px;
+    background-color: var(--color-text-muted);
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.nav-tab-label {
+    font-size: 18px;
+    color: var(--color-text-muted);
+    -unity-font-style: bold;
+}
+
+/* Active Nav State */
+.nav-tab-active .nav-tab-icon {
+    background-color: var(--color-purple);
+}
+
+.nav-tab-active .nav-tab-label {
+    color: #ce93d8;
+}
+.card:hover {
+    border-color: var(--color-primary);
+    background-color: rgba(11, 19, 35, 1);
+}
+
+.card:active {
+    border-color: var(--color-secondary);
+}
+
+.card-icon-estadios {
+    width: 35px;
+    height: 35px;
+    background-color: var(--color-orange, #ff9500);
+    border-radius: 6px;
+}
+
+.bracket-orange {
+    border-top-color: #ff9500;
+    border-left-color: #ff9500;
+    border-right-color: #ff9500;
+    border-bottom-color: #ff9500;
+}
+
+.card-tag-orange {
+    border-color: #ff9500;
+    color: #ff9500;
+}
+
+.card-title-orange {
+    color: #ff9500;
+}
+
+.card-action-btn-orange {
+    color: #ff9500;
+}

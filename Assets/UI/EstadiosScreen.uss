@@ -1,0 +1,124 @@
+:root {
+    --color-bg: #060c17;
+    --color-bg-card: rgba(11, 19, 35, 0.9);
+    --color-primary: #00f3ff;
+    --color-secondary: #00ff88;
+    --color-orange: #ff9500;
+    --color-text-white: #ffffff;
+    --color-text-muted: #8892b0;
+    --color-border: rgba(0, 243, 255, 0.15);
+}
+
+.full-screen { width: 100%; height: 100%; position: absolute; }
+.bg-dark { background-color: var(--color-bg); }
+
+.status-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: rgba(6, 12, 23, 0.5);
+}
+.status-left { font-size: 20px; color: var(--color-orange); -unity-font-style: bold; }
+.status-right { font-size: 20px; color: var(--color-text-muted); -unity-text-align: middle-right; }
+
+.navigation-header { padding: 25px 30px 10px 30px; }
+.btn-back {
+    background-color: transparent;
+    border-width: 0;
+    color: var(--color-text-muted);
+    font-size: 24px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    padding: 0;
+    margin: 0;
+}
+.btn-back:hover { color: var(--color-orange); }
+
+.config-title-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px 20px 30px;
+}
+.config-title { font-size: 34px; -unity-font-style: bold; color: var(--color-orange); }
+.card-tag {
+    font-size: 16px;
+    -unity-font-style: bold;
+    padding: 4px 10px;
+    background-color: rgba(6, 12, 23, 0.8);
+    border-width: 2px;
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+.card-tag-orange { border-color: var(--color-orange); color: var(--color-orange); }
+
+.scroll-view-container { flex-grow: 1; padding: 0 30px; }
+
+.section-label {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: var(--color-text-muted);
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.stadium-card {
+    background-color: var(--color-bg-card);
+    border-width: 2px;
+    border-color: var(--color-border);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.stadium-header {
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+    border-width: 0;
+    padding: 18px;
+    margin: 0;
+}
+
+.stadium-number {
+    font-size: 20px;
+    color: var(--color-text-muted);
+    -unity-font-style: bold;
+    margin-right: 15px;
+}
+
+.stadium-info { flex-grow: 1; align-items: flex-start; }
+.stadium-name { font-size: 22px; -unity-font-style: bold; color: var(--color-text-white); }
+.stadium-desc { font-size: 15px; color: var(--color-text-muted); }
+
+.badge-phase {
+    font-size: 14px;
+    -unity-font-style: bold;
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+.badge-final { background-color: rgba(255, 87, 34, 0.15); color: #ff5722; border-width: 2px; border-color: #ff5722; }
+.badge-grupos { background-color: rgba(0, 243, 255, 0.1); color: var(--color-primary); border-width: 2px; border-color: var(--color-primary); }
+
+.model-preview-container {
+    display: none;
+    height: 260px;
+    margin: 0 18px 18px 18px;
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: center;
+    border-width: 2px;
+    border-color: var(--color-orange);
+}
+
+.model-preview-image {
+    width: 100%;
+    height: 220px;
+}
+
+.model-preview-hint {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin-top: 8px;
+    -unity-text-align: middle-center;
+}

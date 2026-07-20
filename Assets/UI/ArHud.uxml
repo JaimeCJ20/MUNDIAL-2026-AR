@@ -1,0 +1,39 @@
+<!--
+2026-07-15 AI-Tag
+This was created with the help of Assistant, a Unity Artificial Intelligence product.
+-->
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd">
+    <ui:Style src="project://database/Assets/UI/ArHud.uss" />
+    <ui:VisualElement name="root" class="full-screen-transparent">
+        
+        <!-- HUD Header with back button & AR active state -->
+        <ui:VisualElement class="hud-header">
+            <ui:Button name="btn-hud-back" text="← VOLVER AL MENÚ" class="btn-hud-back" />
+            <ui:VisualElement class="indicator-container">
+                <ui:VisualElement class="indicator-pulse" />
+                <ui:Label text="SCANNER AR ACTIVO" class="indicator-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Scanner Viewfinder / Reticle in Center -->
+        <ui:VisualElement class="reticle-container">
+            <ui:VisualElement class="scanner-frame">
+                <ui:VisualElement class="scanner-corner sc-tl" />
+                <ui:VisualElement class="scanner-corner sc-tr" />
+                <ui:VisualElement class="scanner-corner sc-bl" />
+                <ui:VisualElement class="scanner-corner sc-br" />
+                <!-- Horizontal scanning laser simulation line -->
+                <ui:VisualElement class="scanner-laser" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Instruction / Info Footer -->
+        <ui:VisualElement class="hud-footer">
+            <ui:VisualElement class="guide-box">
+                <ui:Label text="ENFOCA UN MARCADOR DE ESTADIO O JUGADOR" class="guide-text" />
+                <ui:Label text="SISTEMA AR AJUSTADO A SENSORES ULTRA-PRECISOS" class="guide-subtext" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
